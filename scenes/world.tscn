@@ -1,0 +1,25 @@
+[gd_scene format=3 uid="uid://col0j5wqchl24"]
+
+[ext_resource type="Script" uid="uid://cn7r78h272r7r" path="res://scenes/world.gd" id="1_g3qij"]
+[ext_resource type="PackedScene" uid="uid://bsttkau1txvie" path="res://scenes/player.tscn" id="2_4wyf3"]
+[ext_resource type="PackedScene" uid="uid://c8vuu6k6s8iqq" path="res://ui/main_menu.tscn" id="2_c4llm"]
+
+[sub_resource type="Environment" id="Environment_fblgx"]
+
+[node name="World" type="Node2D" unique_id=1206342386]
+script = ExtResource("1_g3qij")
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="." unique_id=381918683]
+environment = SubResource("Environment_fblgx")
+
+[node name="Main" type="Node2D" parent="." unique_id=1038896153]
+
+[node name="Player" parent="Main" unique_id=979849324 instance=ExtResource("2_4wyf3")]
+
+[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=532029664]
+
+[node name="MainMenu" parent="CanvasLayer" unique_id=177172101 instance=ExtResource("2_c4llm")]
+size_flags_horizontal = 0
+size_flags_vertical = 0
+
+[connection signal="exit_game" from="CanvasLayer/MainMenu" to="." method="_on_main_menu_exit_game"]

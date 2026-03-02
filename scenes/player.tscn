@@ -1,0 +1,14 @@
+[gd_scene format=3 uid="uid://bsttkau1txvie"]
+
+[ext_resource type="Texture2D" uid="uid://275kji7cgrje" path="res://assets/textures/whitrabt-64.png" id="1_3vyb7"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_g2els"]
+atlas = ExtResource("1_3vyb7")
+region = Rect2(76, 210, 32, 48)
+
+[node name="Player" type="Node2D" unique_id=979849324]
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1858727838]
+texture = SubResource("AtlasTexture_g2els")
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=126580633]

@@ -1,0 +1,50 @@
+[gd_scene format=3 uid="uid://c8vuu6k6s8iqq"]
+
+[ext_resource type="Script" uid="uid://76068dqqcmk8" path="res://ui/main_menu.gd" id="1_0dkrt"]
+[ext_resource type="Theme" uid="uid://ctscyud64gejt" path="res://mhm_theme.tres" id="1_t7e0r"]
+
+[node name="MainMenu" type="Control" unique_id=1115933122]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_0dkrt")
+
+[node name="PanelContainer" type="PanelContainer" parent="." unique_id=564436076]
+layout_mode = 1
+anchors_preset = 4
+anchor_top = 0.5
+anchor_bottom = 0.5
+offset_left = 12.0
+offset_top = -111.0
+offset_right = 241.0
+offset_bottom = 111.0
+grow_vertical = 2
+theme = ExtResource("1_t7e0r")
+
+[node name="VboxContainer" type="VBoxContainer" parent="PanelContainer" unique_id=177172101]
+layout_mode = 2
+size_flags_horizontal = 0
+theme_override_constants/separation = 32
+alignment = 1
+
+[node name="NewGameButton" type="Button" parent="PanelContainer/VboxContainer" unique_id=1359342014]
+layout_mode = 2
+theme = ExtResource("1_t7e0r")
+text = "New Game"
+
+[node name="SettingsButton" type="Button" parent="PanelContainer/VboxContainer" unique_id=21449362]
+layout_mode = 2
+theme = ExtResource("1_t7e0r")
+text = "Settings"
+
+[node name="ExitButton" type="Button" parent="PanelContainer/VboxContainer" unique_id=1421046879]
+layout_mode = 2
+theme = ExtResource("1_t7e0r")
+text = "Exit"
+
+[connection signal="pressed" from="PanelContainer/VboxContainer/NewGameButton" to="." method="_on_new_game_button_pressed"]
+[connection signal="pressed" from="PanelContainer/VboxContainer/SettingsButton" to="." method="_on_settings_button_pressed"]
+[connection signal="pressed" from="PanelContainer/VboxContainer/ExitButton" to="." method="_on_exit_button_pressed"]

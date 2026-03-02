@@ -1,0 +1,48 @@
+[gd_resource type="Theme" format=3 uid="uid://ctscyud64gejt"]
+
+[ext_resource type="FontFile" uid="uid://1rnbo7ve8pbr" path="res://assets/fonts/Macondo-Regular.ttf" id="1_f78qx"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_f78qx"]
+content_margin_left = 20.0
+content_margin_top = 8.0
+content_margin_right = 20.0
+content_margin_bottom = 8.0
+bg_color = Color(0.41781667, 0.43, 0.3569, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_n8af5"]
+content_margin_left = 12.0
+content_margin_top = 12.0
+content_margin_right = 12.0
+content_margin_bottom = 12.0
+bg_color = Color(0.41781667, 0.43, 0.3569, 1)
+draw_center = false
+border_width_left = 3
+border_width_top = 3
+border_width_right = 3
+border_width_bottom = 3
+corner_radius_top_left = 8
+corner_radius_top_right = 8
+corner_radius_bottom_right = 8
+corner_radius_bottom_left = 8
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_jrfbn"]
+content_margin_left = 32.0
+content_margin_top = 32.0
+content_margin_right = 32.0
+content_margin_bottom = 32.0
+bg_color = Color(0.19766667, 0.2, 0.186, 0.2901961)
+border_width_left = 3
+border_width_top = 3
+border_width_right = 3
+border_width_bottom = 3
+corner_radius_top_left = 12
+corner_radius_top_right = 12
+corner_radius_bottom_right = 12
+corner_radius_bottom_left = 12
+
+[resource]
+Button/font_sizes/font_size = 28
+Button/fonts/font = ExtResource("1_f78qx")
+Button/styles/normal = SubResource("StyleBoxFlat_f78qx")
+Panel/styles/panel = SubResource("StyleBoxFlat_n8af5")
+PanelContainer/styles/panel = SubResource("StyleBoxFlat_jrfbn")
